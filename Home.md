@@ -1,1 +1,1 @@
-Welcome to the quasar-helios-2015 wiki!
+![](https://s3.amazonaws.com/f.cl.ly/items/3u1025003V0A2V243647/Co-pilot%20Joystick.png)
